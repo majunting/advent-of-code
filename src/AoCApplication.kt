@@ -4,6 +4,7 @@ import utils.readInput
 interface AocApplication {
     fun run(year: Int, fileName: String): Pair<Any, Any> {
         val input = readInput(year, fileName)
+        preprocess(input)
         return defaultPart1(input) to defaultPart2(input)
 //        return defaultPart1(input) to 0
     }
@@ -16,8 +17,8 @@ interface AocApplication {
 }
 
 fun main(args: Array<String>) {
-    val day = 10
-    val year = 2025
+    val day = 13
+    val year = 2016
 
     runApp(year, day, true)
     runApp(year, day, false)
